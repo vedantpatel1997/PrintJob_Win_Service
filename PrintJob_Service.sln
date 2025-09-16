@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PrintJob_Service", "PrintJob_Service.csproj", "{342E0B83-EC4C-48FF-AFD5-17AE779C71A7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{342E0B83-EC4C-48FF-AFD5-17AE779C71A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{342E0B83-EC4C-48FF-AFD5-17AE779C71A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{342E0B83-EC4C-48FF-AFD5-17AE779C71A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{342E0B83-EC4C-48FF-AFD5-17AE779C71A7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {89D237D0-4EEF-4FF4-BD49-A9470F171BE9}
+	EndGlobalSection
+EndGlobal
